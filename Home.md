@@ -1,0 +1,1 @@
+Since the [How to deploy this sample to Azure](https://github.com/AzureADSamples/WebApp-MultiTenant-OpenIdConnect-DotNet#how-to-deploy-this-sample-to-azure) section is empty, I posted [set up pointers](https://weblogs.asp.net/cschittko/setting-up-web-app-multitenant-azure-ad-sample) on my blog.
